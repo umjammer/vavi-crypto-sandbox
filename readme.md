@@ -5,6 +5,8 @@
 
 # vavi-crypto-sandbox
 
+<img alt="logo" src="src/test/resources/duke_digital_key.png" width="160" />
+
  * windows certifications
  * Camellia
  * Eniguma
@@ -15,6 +17,9 @@
  * [maven](https://jitpack.io/#umjammer/vavi-crypto-sandbox)
 
 ## Usage
+
+ - [camellia](src/test/java/vavi/crypto/camellia/CamelliaTest.java)
+ - [enigma](src/test/java/vavi/crypto/enigma/EnigmaTest.java)
 
 ## References
 
@@ -46,9 +51,13 @@ For inquires regarding of Camellia, please access here.
 
  * ~~enigma (doesn't work)~~ nice gemini3!
  * rococoa
-   * notification
+   * ~~notification~~ ... [vavi-apps-hub](https://github.com/umjammer/vavi-apps-hub)
    * keychain (cyberduck/core/dylib)
      * https://github.com/conormcd/osx-keychain-java
  * jna platform contains CFxxx
  * ~~libkirk [jpcsp](https://github.com/jpcsp/jpcsp)~~
  * ~~INSTRUMENTATION BECOMES NOT WORKING AFTER java17~~
+
+---
+
+<sub>image designed by @umjammer, drawn by nano banana</sub>

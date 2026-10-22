@@ -36,7 +36,7 @@
           <plugin>
             <groupId>org.codehaus.mojo</groupId>
             <artifactId>native-maven-plugin</artifactId>
-            <version>1.0-alpha-11</version>
+            <version>1.2.2</version>
             <extensions>true</extensions>
             <configuration>
               <javahClassNames>
@@ -68,6 +68,7 @@
               <linkerEndOptions>
                 <linkerEndOption>-o ${project.build.directory}/mscrypto.dll</linkerEndOption>
               </linkerEndOptions>
+              <attach>false</attach> <!-- dylib is bundled in the jar; attaching it as the main artifact breaks maven-jar-plugin 3.x -->
             </configuration>
             <executions>
               <execution>
@@ -91,7 +92,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.12.1</version>
+        <version>3.16.0</version>
         <configuration>
           <release>17</release>
           <testExcludes>
@@ -103,7 +104,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-antrun-plugin</artifactId>
-        <version>3.1.0</version>
+        <version>3.2.0</version>
         <executions>
           <execution>
             <id>keychain</id>
@@ -169,7 +170,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.2.5</version>
+        <version>3.6.1</version>
         <configuration>
           <argLine>
             -javaagent:${project.build.directory}/vavi-instrumentation.jar
@@ -205,7 +206,7 @@
     <dependency>
       <groupId>com.github.umjammer</groupId> <!-- vavi / com.github.umjammer -->
       <artifactId>vavi-commons</artifactId>
-      <version>1.1.24</version>
+      <version>1.1.25</version>
     </dependency>
 
     <dependency>
@@ -217,7 +218,7 @@
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcprov-jdk18on</artifactId>
-      <version>1.86</version>
+      <version>1.87</version>
     </dependency>
 
     <dependency>
